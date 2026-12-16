@@ -6,6 +6,8 @@
 <title>Hermano Flávio — Engineering Manager & AI Engineer</title>
 <meta name="claude:search" content="Landing page pessoal de portfólio de um engenheiro de software e gestor de times. O visitante lê o resumo profissional, vê um caso de agente de IA em produção, navega por projetos com links para o GitHub e pela trajetória. Visual claro azul-aço com tipografia grotesca condensada e retrato circular; também chamada de site pessoal, currículo online ou portfólio.">
 <meta name="description" content="Hermano Flávio: 20 anos em engenharia de software, lidera squads de alta escala no Luizalabs e coloca agentes de IA em produção para clientes reais.">
+<link rel="alternate" hreflang="pt-BR" href="https://www.hermanitto.com.br/">
+<link rel="alternate" hreflang="en" href="https://www.hermanitto.com.br/en/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
@@ -38,6 +40,9 @@
   .top nav{display:flex;gap:1.6rem}
   .top nav a{text-decoration:none;color:var(--ink-soft)}
   .top nav a:hover{color:var(--ink)}
+  .top-r{display:flex;align-items:center;gap:1.6rem}
+  .lang{font-weight:700;text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:.3rem .85rem;font-size:.9rem}
+  .lang:hover{background:var(--ink);color:var(--paper)}
   @media (max-width:640px){.top nav{display:none}}
 
   /* hero */
@@ -138,12 +143,15 @@
 
 <header class="wrap top">
   <b>Hermano Flávio</b>
-  <nav aria-label="Seções">
-    <a href="#sobre">Sobre</a>
-    <a href="#portfolio">Portfólio</a>
-    <a href="#trajetoria">Trajetória</a>
-    <a href="#contato">Contato</a>
-  </nav>
+  <div class="top-r">
+    <nav aria-label="Seções">
+      <a href="#sobre">Sobre</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="lang" href="en/" hreflang="en" lang="en" aria-label="View in English">EN</a>
+  </div>
 </header>
 
 <main>

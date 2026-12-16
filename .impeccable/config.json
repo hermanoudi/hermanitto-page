@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T18:21:03.053Z",
+        "reason": "Claude triage: section.contact is a full-bleed band; its content sits in .wrap (width: 100% - 3rem, centered), giving 24px+ side inset the static detector does not compute"
+      }
+    ]
+  }
+}
